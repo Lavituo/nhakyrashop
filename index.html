@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NhakyraShop — Catálogo Oficial y Tienda Online Paraguay</title>
+  <meta name="description" content="Tienda online NhakyraShop en Paraguay. Electrodomésticos, tecnología, automotor, hogar y cuidado personal con envío seguro a todo el país.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050706'/%3E%3Cpath d='M9 22V10h3.2l5.6 7.5V10H21v12h-3.1l-5.7-7.6V22H9z' fill='%2346f527'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+
+    <!-- ====================================================================
+         MENÚ LATERAL LTE (Conserva el LOGO ORIGINAL de NhakyraShop)
+         ==================================================================== -->
+    <aside class="lte-sidebar offcanvas-lg offcanvas-start" tabindex="-1" id="lteSidebar" aria-label="Menú principal de catálogos">
+      <div class="lte-brand">
+        <a href="#inicio" class="d-flex align-items-center gap-2 text-decoration-none min-w-0">
+          <!-- LOGO ORIGINAL DE NHAKYRASHOP CONSERVADO -->
+          <img src="https://zappy.com.py/uploads/tiendas/logos/LOGO20260819_6a85eb17697f0.jpg" alt="NhakyraShop" class="lte-brand-logo" referrerpolicy="no-referrer">
+          <div class="lte-brand-text d-flex flex-column min-w-0">
+            <span class="lte-brand-name text-truncate">Nhakyra<span class="text-neon">Shop</span></span>
+            <span class="lte-brand-sub text-truncate">Tienda Online · PY</span>
+          </div>
+        </a>
+        <button type="button" class="icon-btn lte-collapse-btn d-none d-lg-inline-flex" id="sidebarCollapseBtn" title="Contraer menú" aria-label="Contraer menú lateral">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="icon-btn d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#lteSidebar" aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="lte-scroll">
+        <div class="lte-section-label">Navegación</div>
+        <ul class="lte-nav-list">
+          <li>
+            <button type="button" class="lte-nav-btn is-active" data-nav="all">
+              <svg class="lte-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+              <span class="lte-nav-label">Catálogo completo</span>
+              <span class="lte-badge" id="badgeTotalCount">74</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="lte-nav-btn" data-nav="offers">
+              <svg class="lte-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <span class="lte-nav-label">Ofertas del mes</span>
+              <span class="lte-badge" id="badgeOffersCount">17</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="lte-nav-btn" data-scroll="#producto-destacado">
+              <svg class="lte-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+              <span class="lte-nav-label">Producto destacado</span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="lte-nav-btn" data-scroll="#formulario-pedido">
+              <svg class="lte-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              <span class="lte-nav-label">Completar envío</span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="lte-section-label">Categorías y submenús</div>
+        <ul class="lte-nav-list" id="lteCategoryTree">
+          <!-- Renderizado desde catalog-data.js -->
+        </ul>
+      </div>
+
+      <!-- Tarjeta inferior estilo referencia con bandera de Paraguay -->
+      <div class="lte-sidebar-footer">
+        <div class="lte-promo-card">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--neon-500)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            <div>
+              <div class="fw-bold small text-light lh-sm">Envíos a todo Paraguay</div>
+              <div class="text-secondary" style="font-size:0.72rem;">Rápido, seguro y confiable.</div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-surface btn-sm w-100 mt-1" data-scroll="#contacto-soporte">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="var(--neon-500)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            Consultar por pedido
+          </button>
+          <div class="py-ribbon" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         ÁREA PRINCIPAL
+         ==================================================================== -->
+    <div class="app-main" id="inicio">
+
+      <!-- Top Navigation Bar -->
+      <header class="topbar d-flex align-items-center py-2">
+        <div class="container-fluid px-3 px-lg-4">
+          <div class="d-flex align-items-center justify-content-between gap-2 gap-md-3">
+            <div class="d-flex align-items-center gap-2 flex-grow-1 min-w-0">
+              <button type="button" class="icon-btn d-lg-none flex-shrink-0" data-bs-toggle="offcanvas" data-bs-target="#lteSidebar" aria-controls="lteSidebar" aria-label="Abrir menú de catálogos">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+              </button>
+
+              <button type="button" class="icon-btn d-none flex-shrink-0" id="sidebarExpandBtn" title="Expandir menú" aria-label="Expandir menú lateral">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+
+              <!-- Buscador pill (tablet/desktop) -->
+              <div class="search-box d-none d-md-block">
+                <svg class="search-box-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="globalSearchInput" class="form-control search-input" placeholder="Buscar productos, marcas o categorías..." aria-label="Buscar productos">
+                <button type="button" class="search-clear" id="searchClearBtn" aria-label="Limpiar búsqueda">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+              </div>
+
+              <!-- Marca en móvil -->
+              <span class="font-display fw-bold d-md-none text-truncate">Nhakyra<span class="text-neon">Shop</span></span>
+            </div>
+
+            <div class="d-flex align-items-center gap-2 flex-shrink-0">
+              <!-- Notificación de ofertas -->
+              <button type="button" class="icon-btn d-none d-sm-inline-flex" id="notifOffersBtn" title="Ofertas activas" aria-label="Ver novedades y ofertas">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              </button>
+
+              <!-- Sesión de usuario -->
+              <div id="authGuestArea">
+                <button type="button" class="btn btn-surface btn-sm py-2 px-3" data-bs-toggle="modal" data-bs-target="#authModal" id="openLoginBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <span class="d-none d-sm-inline">Iniciar sesión</span>
+                </button>
+              </div>
+
+              <div class="dropdown d-none" id="authUserArea">
+                <button type="button" class="btn btn-surface btn-sm py-1 px-2 dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false" id="userDropdownBtn">
+                  <span class="user-avatar-chip" id="userAvatarInitials">CB</span>
+                  <span class="d-none d-sm-inline small fw-semibold" id="userDisplayName">Usuario</span>
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li class="px-3 py-2 border-bottom border-secondary border-opacity-25">
+                    <div class="small fw-semibold text-light" id="userDropdownFullName">Usuario</div>
+                    <div class="text-secondary" style="font-size:0.74rem;" id="userDropdownEmail">correo@ejemplo.com</div>
+                  </li>
+                  <li>
+                    <button type="button" class="dropdown-item mt-1" id="userAutofillBtn">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                      Completar envío con mis datos
+                    </button>
+                  </li>
+                  <li>
+                    <button type="button" class="dropdown-item" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                      Ver mi pedido
+                    </button>
+                  </li>
+                  <li><hr class="dropdown-divider border-secondary border-opacity-25"></li>
+                  <li>
+                    <button type="button" class="dropdown-item text-danger" id="logoutBtn">
+                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+                      Cerrar sesión
+                    </button>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Botón Carrito Neón -->
+              <button type="button" class="btn btn-neon btn-sm py-2 px-3" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas" id="openCartBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                <span class="d-none d-sm-inline">Mi pedido</span>
+                <span class="cart-count" id="topbarCartCount">1</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Buscador móvil dedicado -->
+          <div class="d-md-none mt-2">
+            <div class="search-box w-100" style="max-width:100%;">
+              <svg class="search-box-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="mobileSearchInput" class="form-control search-input" placeholder="Buscar productos o categorías..." aria-label="Buscar productos en móvil">
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ==================================================================
+           CONTENIDO PRINCIPAL
+           ================================================================== -->
+      <main class="container-fluid px-3 px-lg-4 py-3 py-lg-4" style="max-width:1360px;">
+
+        <!-- ================================================================
+             HERO BANNER ANIMADO ("Ofertas seleccionadas del mes" — Referencia)
+             ================================================================ -->
+        <section class="hero-offer-banner mb-4" aria-label="Banner animado de ofertas del mes">
+          <div class="row align-items-center g-3 position-relative" style="z-index:2;">
+            <div class="col-12 col-lg-6">
+              <h1 class="hero-headline">
+                Ofertas seleccionadas
+                <span class="hero-headline-accent">del mes</span>
+              </h1>
+              <p class="text-secondary mb-3" style="max-width:46ch;">
+                Productos verificados con entrega rápida en Paraguay. ¡Aprovechá las mejores ofertas!
+              </p>
+              <button type="button" class="btn btn-neon-outline px-4 py-2" id="heroViewOffersBtn">
+                Ver todas las ofertas
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+
+            <div class="col-12 col-lg-6">
+              <div class="hero-visual-stage">
+                <div class="hero-visual-glow" aria-hidden="true"></div>
+                <div class="hero-product-frame" id="heroSlideStage" role="button" tabindex="0" aria-label="Ver producto en oferta destacada">
+                  <div class="position-relative">
+                    <img src="https://zappy.com.py/uploads/productos/PROD20260710_6a5108e62a0fb.jpg" alt="Oferta destacada" class="hero-product-img" id="heroSlideImg" referrerpolicy="no-referrer">
+                    <span class="hero-discount-tag" id="heroSlideBadge">-18%</span>
+                  </div>
+                  <div class="hero-slide-caption d-none d-sm-block">
+                    <div class="text-uppercase text-neon fw-bold" style="font-size:0.68rem;letter-spacing:0.06em;" id="heroSlideCat">Electrodomésticos</div>
+                    <div class="fw-bold small text-light mt-1 product-title-clamp" id="heroSlideTitle">Air Fryer Digital Touch 5.5 Litros</div>
+                    <div class="d-flex align-items-baseline gap-2 mt-2">
+                      <span class="fw-bold text-neon tabular-nums" id="heroSlidePrice">Gs. 424.000</span>
+                      <span class="price-old" id="heroSlideOldPrice">Gs. 520.000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-controls-bar">
+                <span class="stock-pill">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  Stock disponible hoy
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             CARRUSEL ANIMADO DE TARJETAS DE OFERTAS (Estilo Referencia)
+             ================================================================ -->
+        <section class="mb-4" aria-label="Carrusel animado de ofertas destacadas">
+          <div class="marquee-viewport">
+            <div class="marquee-track" id="offersMarqueeTrack">
+              <!-- 2 grupos GPU-safe inyectados desde app.js -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             BARRA DE CONFIANZA (4 Tarjetas Neón — Estilo Referencia)
+             ================================================================ -->
+        <section class="row g-3 mb-5 reveal-on-scroll" aria-label="Garantías de compra">
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="trust-card p-3 h-100 d-flex align-items-center gap-3">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </div>
+              <div>
+                <div class="fw-bold small text-light">Compra protegida</div>
+                <div class="text-secondary" style="font-size:0.77rem;">Tus datos y pagos seguros</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="trust-card p-3 h-100 d-flex align-items-center gap-3">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <div>
+                <div class="fw-bold small text-light">Envíos a todo Paraguay</div>
+                <div class="text-secondary" style="font-size:0.77rem;">Rápidos y confiables</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="trust-card p-3 h-100 d-flex align-items-center gap-3">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+              </div>
+              <div>
+                <div class="fw-bold small text-light">Atención directa</div>
+                <div class="text-secondary" style="font-size:0.77rem;">Soporte por WhatsApp</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="trust-card p-3 h-100 d-flex align-items-center gap-3">
+              <div class="trust-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </div>
+              <div>
+                <div class="fw-bold small text-light">Productos verificados</div>
+                <div class="text-secondary" style="font-size:0.77rem;">Calidad garantizada</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             PRODUCTO DESTACADO (Default: Taza Batidora de Vidrio)
+             ================================================================ -->
+        <section class="surface-card p-3 p-md-4 mb-5 reveal-on-scroll" id="producto-destacado" aria-label="Detalle del producto seleccionado">
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-6">
+              <div class="spotlight-main-img-wrap mb-3">
+                <img src="https://zappy.com.py/uploads/productos/PROD20260720_6a5e8978443fb.jpg" alt="Taza Batidora de Vidrio" class="spotlight-main-img" id="spotlightMainImg" referrerpolicy="no-referrer">
+              </div>
+              <div class="row g-2" id="spotlightThumbs"></div>
+            </div>
+
+            <div class="col-12 col-lg-6 d-flex flex-column gap-3">
+              <div class="d-flex flex-wrap gap-2">
+                <span class="meta-pill is-neon" id="spotlightCatBadge">Electrodomésticos · Bebidas</span>
+                <span class="meta-pill tabular-nums" id="spotlightRatingBadge">4,7 (19 valoraciones)</span>
+                <span class="meta-pill tabular-nums" id="spotlightStockBadge">304 disponibles</span>
+              </div>
+
+              <h2 class="h2 fw-bold mb-0" id="spotlightTitle">Taza Batidora de Vidrio</h2>
+
+              <div class="d-flex align-items-baseline gap-3 flex-wrap">
+                <span class="fs-2 fw-bold tabular-nums text-neon" id="spotlightPrice">Gs. 110.000</span>
+                <span class="price-old fs-6" id="spotlightOldPrice">Gs. 145.000</span>
+              </div>
+
+              <p class="text-secondary mb-0" id="spotlightDesc"></p>
+
+              <div class="spec-box">
+                <div class="row g-2" id="spotlightSpecs"></div>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center gap-2">
+                <div class="qty-control" aria-label="Cantidad">
+                  <button type="button" class="qty-btn" id="spotlightQtyMinus" aria-label="Restar unidad">−</button>
+                  <span class="qty-val" id="spotlightQtyVal">1</span>
+                  <button type="button" class="qty-btn" id="spotlightQtyPlus" aria-label="Sumar unidad">+</button>
+                </div>
+                <button type="button" class="btn btn-neon px-4 py-2 flex-grow-1 flex-sm-grow-0" style="min-height:46px;" id="spotlightOrderNowBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  Pedir ahora
+                </button>
+                <button type="button" class="btn btn-surface px-3 py-2 flex-grow-1 flex-sm-grow-0" style="min-height:46px;" id="spotlightAddCartBtn">
+                  Agregar al pedido
+                </button>
+                <button type="button" class="btn btn-neon-outline px-3 py-2 flex-grow-1 flex-sm-grow-0" style="min-height:46px;" id="spotlightOpenSpecBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  Ficha técnica
+                </button>
+              </div>
+
+              <div class="p-3 rounded-3" style="background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+                <label for="quickCityCheck" class="form-label mb-2">Verificá cobertura y costo de envío</label>
+                <select id="quickCityCheck" class="form-select mb-2">
+                  <option value="">Seleccioná tu ciudad para consultar...</option>
+                </select>
+                <div class="small text-secondary" id="quickCoverageResult">
+                  Elegí tu localidad para conocer el tiempo y costo estimado de entrega.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             CATÁLOGO ORDENADO POR CATEGORÍAS Y SUBCATÁLOGOS
+             ================================================================ -->
+        <section id="catalogo-productos" class="mb-5 reveal-on-scroll" aria-label="Catálogo de productos">
+          <div class="row align-items-end g-3 mb-3">
+            <div class="col-12 col-md-7">
+              <h2 class="h3 fw-bold mb-1" id="catalogHeading">Catálogo completo</h2>
+              <p class="small text-secondary mb-0" id="catalogSubtitle">Mostrando 74 productos organizados en 6 categorías</p>
+            </div>
+            <div class="col-12 col-md-5 d-flex gap-2 justify-content-md-end">
+              <select id="catalogSortSelect" class="form-select w-auto flex-grow-1 flex-md-grow-0" aria-label="Ordenar productos">
+                <option value="featured">Ordenar: Destacados</option>
+                <option value="price-asc">Precio: Menor a mayor</option>
+                <option value="price-desc">Precio: Mayor a menor</option>
+                <option value="name-asc">Nombre: A - Z</option>
+              </select>
+              <button type="button" class="btn btn-surface flex-shrink-0 d-none" id="resetFiltersBtn">Ver todos</button>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2 overflow-auto pb-2 mb-3" id="subcatChips" aria-label="Filtros rápidos de subcatálogo"></div>
+
+          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-3" id="productGrid"></div>
+        </section>
+
+        <!-- ================================================================
+             FORMULARIO DE ENVÍO Y COMPRA (3 PASOS · OPTIMIZADO MÓVIL)
+             ================================================================ -->
+        <section id="formulario-pedido" class="reveal-on-scroll" aria-label="Formulario de envío y compra">
+          <div class="row g-4 align-items-start">
+            <div class="col-12 d-lg-none">
+              <div class="surface-card p-3">
+                <button type="button" class="btn btn-surface w-100 justify-content-between py-2" data-bs-toggle="collapse" data-bs-target="#mobileOrderSummaryCollapse" aria-expanded="false">
+                  <span class="small fw-semibold">Resumen de tu pedido (<span id="mobileSummaryCount">1</span>)</span>
+                  <span class="fw-bold tabular-nums text-neon" id="mobileSummaryTotal">Gs. 110.000</span>
+                </button>
+                <div class="collapse mt-3" id="mobileOrderSummaryCollapse">
+                  <div class="d-flex flex-column gap-2" id="mobileSummaryList"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-7 col-xl-8">
+              <div class="surface-card p-3 p-md-4">
+                <div class="d-flex align-items-center justify-content-between gap-2 pb-3 mb-3 border-bottom border-secondary border-opacity-25">
+                  <h2 class="h4 fw-bold mb-0">Completá tu compra</h2>
+                  <span class="meta-pill is-neon">Envío seguro</span>
+                </div>
+
+                <div class="stepper-bar mb-4" role="tablist" aria-label="Pasos del pedido">
+                  <button type="button" class="step-pill is-active" data-step-target="1">
+                    <span class="step-num">1</span>
+                    <span>Envío</span>
+                  </button>
+                  <button type="button" class="step-pill" data-step-target="2">
+                    <span class="step-num">2</span>
+                    <span>Receptor</span>
+                  </button>
+                  <button type="button" class="step-pill" data-step-target="3">
+                    <span class="step-num">3</span>
+                    <span>Pago</span>
+                  </button>
+                </div>
+
+                <form id="checkoutForm" novalidate>
+                  <!-- PASO 1: ENVÍO -->
+                  <div class="form-step is-active" data-step="1">
+                    <div class="mb-3">
+                      <label class="form-label">Ciudades frecuentes (selección rápida)</label>
+                      <div class="city-quick-chips" id="quickCityChips">
+                        <button type="button" class="chip-btn" data-quick-city="Asunción">Asunción</button>
+                        <button type="button" class="chip-btn" data-quick-city="San Lorenzo">San Lorenzo</button>
+                        <button type="button" class="chip-btn" data-quick-city="Luque">Luque</button>
+                        <button type="button" class="chip-btn" data-quick-city="Fernando de la Mora">Fdo. de la Mora</button>
+                        <button type="button" class="chip-btn" data-quick-city="Ciudad del Este">Ciudad del Este</button>
+                        <button type="button" class="chip-btn" data-quick-city="Encarnación">Encarnación</button>
+                      </div>
+                    </div>
+
+                    <div class="row g-3">
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutCity" class="form-label">Ciudad de entrega *</label>
+                        <select id="checkoutCity" name="ciudad" class="form-select" required>
+                          <option value="">Seleccioná tu ciudad</option>
+                        </select>
+                        <div class="invalid-feedback">Seleccioná una ciudad para calcular tu envío.</div>
+                      </div>
+
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutNeighborhood" class="form-label">Barrio o zona *</label>
+                        <input type="text" id="checkoutNeighborhood" name="barrio" class="form-control" placeholder="Ej.: Las Mercedes, Villa Morra" required>
+                        <div class="invalid-feedback">Ingresá tu barrio para ubicar mejor la entrega.</div>
+                      </div>
+
+                      <div class="col-12">
+                        <div class="shipping-preview-card d-flex align-items-center justify-content-between gap-2 flex-wrap" id="shippingPreviewCard">
+                          <div class="d-flex align-items-center gap-2">
+                            <div class="trust-icon" style="width:34px;height:34px;">
+                              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                            </div>
+                            <div>
+                              <div class="small fw-semibold text-light" id="shippingPreviewTitle">Costo de envío según ciudad</div>
+                              <div class="text-secondary" style="font-size:0.78rem;" id="shippingPreviewEta">Elegí tu ciudad arriba para ver el tiempo estimado.</div>
+                            </div>
+                          </div>
+                          <span class="fw-bold tabular-nums text-neon" id="shippingPreviewCost">—</span>
+                        </div>
+                      </div>
+
+                      <div class="col-12">
+                        <label for="checkoutAddress" class="form-label">Dirección exacta (calle y número) *</label>
+                        <input type="text" id="checkoutAddress" name="direccion" class="form-control" placeholder="Ej.: Av. España 1245 casi Brasil" required>
+                        <div class="invalid-feedback">Ingresá la calle y número de casa o edificio.</div>
+                      </div>
+
+                      <div class="col-12">
+                        <label for="checkoutRef" class="form-label d-flex justify-content-between">
+                          <span>Referencia para el repartidor</span>
+                          <span class="text-secondary fw-normal" style="font-size:0.75rem;">Opcional</span>
+                        </label>
+                        <textarea id="checkoutRef" name="referencia" class="form-control" rows="2" placeholder="Ej.: Portón verde, frente a la plaza o timbre 2B"></textarea>
+                      </div>
+
+                      <div class="col-12 col-sm-6">
+                        <label class="form-label">Ubicación GPS</label>
+                        <button type="button" class="btn btn-surface w-100" style="min-height:48px;" id="geoLocateBtn">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                          <span id="geoLocateLabel" class="text-truncate">Usar mi ubicación</span>
+                        </button>
+                      </div>
+
+                      <div class="col-12 col-sm-6">
+                        <label for="fachadaInput" class="form-label">Foto de fachada (opcional)</label>
+                        <label for="fachadaInput" class="upload-dropzone mb-0">
+                          <div class="min-w-0">
+                            <div class="small fw-semibold text-truncate" id="fachadaFileName">Subir foto de casa</div>
+                            <div class="text-secondary" style="font-size:0.74rem;">JPG o PNG · Máx. 5 MB</div>
+                          </div>
+                          <img id="fachadaPreview" class="upload-preview" alt="Vista previa">
+                          <input type="file" id="fachadaInput" accept="image/*" hidden>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="d-grid d-sm-flex justify-content-sm-between align-items-sm-center gap-2 mt-4 pt-3 border-top border-secondary border-opacity-25">
+                      <span class="small text-secondary d-none d-sm-inline">Paso 1 de 3 · Datos de envío</span>
+                      <button type="button" class="btn btn-neon py-2 px-4" style="min-height:48px;" data-next-step="2">
+                        Continuar a datos personales
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- PASO 2: RECEPTOR -->
+                  <div class="form-step" data-step="2">
+                    <div class="row g-3">
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutName" class="form-label">Nombre y apellido *</label>
+                        <input type="text" id="checkoutName" name="nombre_completo" class="form-control" placeholder="Ej.: Carlos Benítez" required>
+                        <div class="invalid-feedback">Ingresá el nombre de quien recibe el pedido.</div>
+                      </div>
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutDoc" class="form-label">N° de Cédula (C.I.) *</label>
+                        <input type="text" id="checkoutDoc" name="documento" class="form-control tabular-nums" inputmode="numeric" placeholder="Ej.: 4521890" required>
+                        <div class="invalid-feedback">Ingresá un número de documento válido.</div>
+                      </div>
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutPhone" class="form-label">Teléfono / WhatsApp *</label>
+                        <div class="input-group">
+                          <span class="input-group-text tabular-nums">+595</span>
+                          <input type="tel" id="checkoutPhone" name="numero_local" class="form-control tabular-nums" inputmode="tel" placeholder="981123456" required>
+                          <div class="invalid-feedback">Ingresá un número de celular válido.</div>
+                        </div>
+                      </div>
+                      <div class="col-12 col-md-6">
+                        <label for="checkoutEmail" class="form-label">Correo electrónico</label>
+                        <input type="email" id="checkoutEmail" name="correo" class="form-control" placeholder="tucorreo@ejemplo.com">
+                      </div>
+
+                      <div class="col-12">
+                        <div class="p-3 rounded-3" style="background:var(--bg-canvas);border:1px solid var(--border-subtle);">
+                          <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" role="switch" id="facturaOtraToggle">
+                            <label class="form-check-label fw-semibold small" for="facturaOtraToggle">
+                              Facturar a nombre de otra persona o empresa (RUC)
+                            </label>
+                          </div>
+                          <div class="collapsible-fields" id="facturaFieldsWrap">
+                            <div class="collapsible-fields-inner">
+                              <div class="row g-3 pt-3">
+                                <div class="col-12 col-md-6">
+                                  <label for="facturaRuc" class="form-label">RUC</label>
+                                  <input type="text" id="facturaRuc" class="form-control tabular-nums" placeholder="Ej.: 80012345-6">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                  <label for="facturaRazon" class="form-label">Razón social</label>
+                                  <input type="text" id="facturaRazon" class="form-control" placeholder="Nombre o razón social">
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="d-grid d-sm-flex justify-content-sm-between gap-2 mt-4 pt-3 border-top border-secondary border-opacity-25">
+                      <button type="button" class="btn btn-surface py-2 px-4 order-2 order-sm-1" style="min-height:48px;" data-prev-step="1">Volver a envío</button>
+                      <button type="button" class="btn btn-neon py-2 px-4 order-1 order-sm-2" style="min-height:48px;" data-next-step="3">Continuar a pago</button>
+                    </div>
+                  </div>
+
+                  <!-- PASO 3: PAGO -->
+                  <div class="form-step" data-step="3">
+                    <label class="form-label mb-2">Seleccioná tu forma de pago</label>
+                    <div class="row g-3" id="paymentOptions">
+                      <div class="col-12 col-md-4">
+                        <label class="payment-card is-selected">
+                          <input type="radio" name="metodo_pago" value="Efectivo contra entrega" checked>
+                          <span class="fw-semibold small text-light">Contra entrega</span>
+                          <span class="text-secondary" style="font-size:0.78rem;">Pagás en efectivo o POS al recibir tu pedido.</span>
+                        </label>
+                      </div>
+                      <div class="col-12 col-md-4">
+                        <label class="payment-card">
+                          <input type="radio" name="metodo_pago" value="Transferencia bancaria / Alias">
+                          <span class="fw-semibold small text-light">Transferencia / Alias</span>
+                          <span class="text-secondary" style="font-size:0.78rem;">Confirmación rápida por SIPAP o banco local.</span>
+                        </label>
+                      </div>
+                      <div class="col-12 col-md-4">
+                        <label class="payment-card">
+                          <input type="radio" name="metodo_pago" value="Tarjeta de crédito o débito">
+                          <span class="fw-semibold small text-light">Tarjeta</span>
+                          <span class="text-secondary" style="font-size:0.78rem;">Débito o crédito mediante enlace protegido.</span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="d-grid d-sm-flex justify-content-sm-between gap-2 mt-4 pt-3 border-top border-secondary border-opacity-25">
+                      <button type="button" class="btn btn-surface py-2 px-4 order-2 order-sm-1" style="min-height:48px;" data-prev-step="2">Volver</button>
+                      <button type="submit" class="btn btn-neon py-2 px-4 order-1 order-sm-2" style="min-height:48px;" id="confirmOrderBtn">Confirmar pedido</button>
+                    </div>
+                  </div>
+                </form>
+
+                <div class="order-confirmation" id="orderConfirmation" role="status" aria-live="polite">
+                  <div class="trust-icon mx-auto mb-2" style="width:48px;height:48px;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <h3 class="h5 fw-bold mb-2">Pedido registrado con éxito</h3>
+                  <p class="small text-secondary mx-auto mb-3" style="max-width:48ch;" id="orderConfirmationText"></p>
+                  <button type="button" class="btn btn-surface" id="newOrderResetBtn">Realizar otro pedido</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="col-12 col-lg-5 col-xl-4 d-flex flex-column gap-4">
+              <div class="surface-card p-3 p-md-4 d-none d-lg-block">
+                <div class="d-flex align-items-center justify-content-between pb-3 mb-3 border-bottom border-secondary border-opacity-25">
+                  <h3 class="h5 fw-bold mb-0">Resumen de tu pedido</h3>
+                  <span class="meta-pill tabular-nums" id="summaryItemCount">1 artículo</span>
+                </div>
+                <div class="d-flex flex-column gap-2 mb-3" style="max-height:260px;overflow-y:auto;" id="checkoutSummaryList"></div>
+                <div class="pt-3 border-top border-secondary border-opacity-25 small d-flex flex-column gap-2">
+                  <div class="d-flex justify-content-between text-secondary">
+                    <span>Subtotal productos</span>
+                    <span class="tabular-nums" id="summarySubtotal">Gs. 110.000</span>
+                  </div>
+                  <div class="d-flex justify-content-between text-secondary">
+                    <span>Envío estimado</span>
+                    <span class="tabular-nums" id="summaryShipping">Seleccioná ciudad</span>
+                  </div>
+                  <div class="d-flex justify-content-between fw-bold fs-6 pt-2 mt-1 border-top border-secondary border-opacity-25">
+                    <span>Total estimado</span>
+                    <span class="tabular-nums text-neon" id="summaryTotal">Gs. 110.000</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="surface-card p-3 p-md-4" id="contacto-soporte">
+                <h3 class="h5 fw-bold pb-3 mb-3 border-bottom border-secondary border-opacity-25">Consulta rápida</h3>
+                <form id="contactForm" novalidate class="d-flex flex-column gap-3">
+                  <div>
+                    <label for="contactName" class="form-label">Tu nombre *</label>
+                    <input type="text" id="contactName" class="form-control" placeholder="Nombre completo" required>
+                    <div class="invalid-feedback">Ingresá tu nombre para responderte.</div>
+                  </div>
+                  <div>
+                    <label for="contactMessage" class="form-label">¿En qué producto o envío te ayudamos? *</label>
+                    <textarea id="contactMessage" class="form-control" rows="3" placeholder="Ej.: Quiero consultar stock mayorista o envío a Encarnación" required></textarea>
+                    <div class="invalid-feedback">Escribí brevemente tu consulta.</div>
+                  </div>
+                  <button type="submit" class="btn btn-surface w-100" style="min-height:46px;">Enviar consulta</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="mt-auto border-top border-secondary border-opacity-25 py-4" style="background:var(--bg-sidebar);">
+        <div class="container-fluid px-3 px-lg-4 d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 small text-secondary" style="max-width:1360px;">
+          <div><strong class="text-light">Nhakyra<span class="text-neon">Shop</span></strong> — Tienda Online Paraguay. Todos los derechos reservados.</div>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#inicio" class="text-decoration-none text-secondary">Ofertas</a>
+            <a href="#catalogo-productos" class="text-decoration-none text-secondary">Catálogo</a>
+            <a href="#formulario-pedido" class="text-decoration-none text-secondary">Envío y pedido</a>
+            <a href="https://zappy-app.com/terminos" target="_blank" rel="noopener" class="text-decoration-none text-secondary">Términos</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- CARRITO LATERAL -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header border-bottom border-secondary border-opacity-25">
+      <h5 class="offcanvas-title font-display fw-bold" id="cartOffcanvasLabel">Tu pedido</h5>
+      <button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column gap-2" id="cartDrawerList"></div>
+    <div class="p-3 border-top border-secondary border-opacity-25" style="background:var(--bg-surface);">
+      <div class="d-flex justify-content-between align-items-center fw-bold fs-6 mb-3">
+        <span>Total productos</span>
+        <span class="tabular-nums text-neon" id="drawerSubtotal">Gs. 110.000</span>
+      </div>
+      <button type="button" class="btn btn-neon w-100 py-2" style="min-height:46px;" id="drawerProceedBtn">
+        Ir a completar envío y compra
+      </button>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL DE ACCESO REDISEÑADO (Split-Panel Editorial Obsidian & Neón)
+       ====================================================================== -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered auth-modal-dialog">
+      <div class="modal-content auth-modal-content">
+        <div class="row g-0">
+          <!-- Panel izquierdo de marca (Desktop / Tablet) -->
+          <div class="col-md-5 d-none d-md-flex auth-brand-panel">
+            <div class="position-relative" style="z-index:2;">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <div class="auth-brand-logo-wrap">
+                  <img src="https://zappy.com.py/uploads/tiendas/logos/LOGO20260819_6a85eb17697f0.jpg" alt="NhakyraShop" referrerpolicy="no-referrer">
+                </div>
+                <div>
+                  <div class="font-display fw-bold fs-5 lh-sm text-light">Nhakyra<span class="text-neon">Shop</span></div>
+                  <div class="text-secondary" style="font-size:0.76rem;">Tienda Oficial · Paraguay</div>
+                </div>
+              </div>
+
+              <h4 class="font-display fw-bold text-light lh-sm mb-2">Comprá más rápido en todo Paraguay</h4>
+              <p class="small text-secondary mb-4">Accedé a tu cuenta para gestionar tus direcciones, envíos y ofertas exclusivas.</p>
+
+              <div class="d-flex flex-column gap-3">
+                <div class="auth-perk-item">
+                  <div class="auth-perk-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <div>
+                    <div class="small fw-semibold text-light">Envíos guardados</div>
+                    <div class="text-secondary" style="font-size:0.75rem;">Autocompletá tu dirección y WhatsApp en 1 toque.</div>
+                  </div>
+                </div>
+                <div class="auth-perk-item">
+                  <div class="auth-perk-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                  </div>
+                  <div>
+                    <div class="small fw-semibold text-light">Seguimiento claro</div>
+                    <div class="text-secondary" style="font-size:0.75rem;">Estado de tu pedido en Asunción, Central e interior.</div>
+                  </div>
+                </div>
+                <div class="auth-perk-item">
+                  <div class="auth-perk-icon">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                  </div>
+                  <div>
+                    <div class="small fw-semibold text-light">Ofertas del mes</div>
+                    <div class="text-secondary" style="font-size:0.75rem;">Guardá favoritos y aprovechá descuentos activos.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="position-relative pt-4 mt-4 border-top border-secondary border-opacity-25 d-flex align-items-center gap-2 text-secondary" style="z-index:2;font-size:0.75rem;">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="var(--neon-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>Conexión segura · Datos protegidos</span>
+            </div>
+          </div>
+
+          <!-- Panel derecho de formularios -->
+          <div class="col-12 col-md-7 auth-form-panel">
+            <button type="button" class="icon-btn auth-close-btn" data-bs-dismiss="modal" aria-label="Cerrar ventana">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <!-- Encabezado compacto en móvil -->
+            <div class="d-flex align-items-center gap-2 mb-3 d-md-none pe-5">
+              <div class="auth-brand-logo-wrap" style="width:40px;height:40px;border-radius:11px;">
+                <img src="https://zappy.com.py/uploads/tiendas/logos/LOGO20260819_6a85eb17697f0.jpg" alt="NhakyraShop" referrerpolicy="no-referrer">
+              </div>
+              <div>
+                <div class="font-display fw-bold text-light lh-sm">Nhakyra<span class="text-neon">Shop</span></div>
+                <div class="text-secondary" style="font-size:0.74rem;">Acceso de clientes</div>
+              </div>
+            </div>
+
+            <div class="mb-3 pe-md-5">
+              <h3 class="h4 font-display fw-bold mb-1 text-light" id="authModalLabel">Bienvenido de nuevo</h3>
+              <p class="small text-secondary mb-0" id="authModalSubtitle">Ingresá tus credenciales para continuar con tu compra.</p>
+            </div>
+
+            <!-- Pestañas deslizantes -->
+            <div class="auth-tabs mb-4" id="authTabsBar">
+              <div class="auth-tab-indicator" aria-hidden="true"></div>
+              <button type="button" class="auth-tab-btn is-active" data-auth-tab="login">Iniciar sesión</button>
+              <button type="button" class="auth-tab-btn" data-auth-tab="register">Crear cuenta</button>
+            </div>
+
+            <!-- Vista 1: Iniciar Sesión -->
+            <form id="loginForm" novalidate class="d-flex flex-column gap-3 auth-view-animate">
+              <div>
+                <label for="loginEmail" class="form-label">Correo electrónico o WhatsApp *</label>
+                <div class="auth-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <input type="text" id="loginEmail" class="form-control auth-input-field" placeholder="carlos@ejemplo.com o 981123456" autocomplete="username" required>
+                  <div class="invalid-feedback">Ingresá tu correo o número de teléfono.</div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <label for="loginPass" class="form-label mb-0">Contraseña *</label>
+                  <button type="button" class="btn btn-link p-0 small text-decoration-none text-neon" id="openRecoveryBtn" style="font-size:0.78rem;">¿Olvidaste tu clave?</button>
+                </div>
+                <div class="auth-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <input type="password" id="loginPass" class="form-control auth-input-field" placeholder="Ingresá tu contraseña" autocomplete="current-password" required minlength="4">
+                  <button type="button" class="auth-eye-btn" data-toggle-pass="loginPass" aria-label="Mostrar u ocultar contraseña">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                  <div class="invalid-feedback">Ingresá una contraseña válida (mínimo 4 caracteres).</div>
+                </div>
+              </div>
+
+              <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" role="switch" id="rememberSession" checked>
+                <label class="form-check-label small text-secondary" for="rememberSession">Mantener mi sesión iniciada en este dispositivo</label>
+              </div>
+
+              <button type="submit" class="btn btn-neon w-100 py-2" style="min-height:48px;" id="loginSubmitBtn">
+                Ingresar a mi cuenta
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+
+              <div class="auth-divider my-1">o continuá con</div>
+
+              <div class="row g-2">
+                <div class="col-6">
+                  <button type="button" class="btn btn-social w-100" data-quick-auth="Google">
+                    <svg viewBox="0 0 24 24" width="16" height="16"><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58l3.7 2.87c2.16-1.99 3.72-4.92 3.72-8.69z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09L2.18 7.07C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.7-2.87c-.98.66-2.23 1.06-3.58 1.06-2.86 0-5.29-1.93-6.16-4.53l-3.66 2.84C3.99 20.53 7.7 23 12 23z"/></svg>
+                    Google
+                  </button>
+                </div>
+                <div class="col-6">
+                  <button type="button" class="btn btn-social w-100" data-quick-auth="WhatsApp">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="var(--neon-500)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                    WhatsApp
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Vista 2: Crear Cuenta -->
+            <form id="registerForm" novalidate class="d-none flex-column gap-3 auth-view-animate">
+              <div>
+                <label for="regName" class="form-label">Nombre y apellido *</label>
+                <div class="auth-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <input type="text" id="regName" class="form-control auth-input-field" placeholder="Ej.: María González" autocomplete="name" required>
+                  <div class="invalid-feedback">Ingresá tu nombre completo.</div>
+                </div>
+              </div>
+
+              <div class="row g-2">
+                <div class="col-12 col-sm-6">
+                  <label for="regPhone" class="form-label">WhatsApp *</label>
+                  <div class="input-group">
+                    <span class="input-group-text tabular-nums">+595</span>
+                    <input type="tel" id="regPhone" class="form-control tabular-nums" inputmode="tel" placeholder="981123456" required>
+                    <div class="invalid-feedback">Ingresá tu número.</div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <label for="regEmail" class="form-label">Correo *</label>
+                  <input type="email" id="regEmail" class="form-control" placeholder="tu@correo.com" autocomplete="email" required>
+                  <div class="invalid-feedback">Ingresá un correo válido.</div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <label for="regPass" class="form-label mb-0">Crear contraseña *</label>
+                  <span class="small text-secondary" id="pwStrengthLabel" style="font-size:0.74rem;">Mínimo 6 caracteres</span>
+                </div>
+                <div class="auth-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  <input type="password" id="regPass" class="form-control auth-input-field" placeholder="Creá una clave segura" autocomplete="new-password" required minlength="6">
+                  <button type="button" class="auth-eye-btn" data-toggle-pass="regPass" aria-label="Mostrar u ocultar contraseña">
+                    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                  <div class="invalid-feedback">Elegí una contraseña de al menos 6 caracteres.</div>
+                </div>
+                <div class="pw-strength-bars" id="pwStrengthBars" data-level="0" aria-hidden="true">
+                  <span class="pw-bar"></span><span class="pw-bar"></span><span class="pw-bar"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-neon w-100 py-2" style="min-height:48px;">Crear mi cuenta</button>
+            </form>
+
+            <!-- Vista 3: Recuperar Contraseña -->
+            <form id="recoveryForm" novalidate class="d-none flex-column gap-3 auth-view-animate">
+              <p class="small text-secondary mb-0">Ingresá el correo o WhatsApp con el que te registraste y te enviaremos un enlace seguro para restablecer tu clave.</p>
+              <div>
+                <label for="recoveryContact" class="form-label">Correo o WhatsApp registrado *</label>
+                <div class="auth-input-wrap">
+                  <svg class="auth-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  <input type="text" id="recoveryContact" class="form-control auth-input-field" placeholder="tucorreo@ejemplo.com" required>
+                  <div class="invalid-feedback">Ingresá tu correo o teléfono para continuar.</div>
+                </div>
+              </div>
+              <div class="d-flex gap-2 pt-1">
+                <button type="button" class="btn btn-surface flex-grow-1" style="min-height:46px;" id="backToLoginBtn">Volver</button>
+                <button type="submit" class="btn btn-neon flex-grow-1" style="min-height:46px;">Enviar enlace</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       MODAL FICHA TÉCNICA DEL PRODUCTO
+       ====================================================================== -->
+  <div class="modal fade" id="productSpecModal" tabindex="-1" aria-labelledby="specModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable spec-modal-dialog">
+      <div class="modal-content spec-modal-content">
+        <div class="modal-header border-bottom border-secondary border-opacity-25 px-3 px-md-4 py-3">
+          <div class="d-flex align-items-center flex-wrap gap-2">
+            <span class="meta-pill is-neon" id="specModalCat">Categoría</span>
+            <span class="meta-pill tabular-nums" id="specModalSku">SKU: TPS-98045</span>
+            <span class="meta-pill tabular-nums" id="specModalStock">En stock</span>
+          </div>
+          <button type="button" class="icon-btn flex-shrink-0 ms-auto" data-bs-dismiss="modal" aria-label="Cerrar ficha técnica">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <div class="modal-body p-3 p-md-4">
+          <div class="row g-4 mb-4">
+            <div class="col-12 col-md-5">
+              <div class="spec-modal-img-wrap mb-2">
+                <img src="" alt="" id="specModalImg" referrerpolicy="no-referrer">
+              </div>
+              <div class="row g-2" id="specModalThumbs"></div>
+            </div>
+
+            <div class="col-12 col-md-7 d-flex flex-column gap-3">
+              <div>
+                <h3 class="h4 font-display fw-bold text-light mb-2" id="specModalTitle">Producto</h3>
+                <div class="rating-row mb-2">
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <span class="fw-semibold text-light" id="specModalRating">4.7</span>
+                  <span id="specModalReviews">(19 valoraciones)</span>
+                </div>
+                <div class="d-flex align-items-baseline flex-wrap gap-2">
+                  <span class="fs-3 fw-bold tabular-nums text-neon" id="specModalPrice">Gs. 0</span>
+                  <span class="price-old fs-6" id="specModalOldPrice"></span>
+                  <span class="meta-pill is-neon d-none" id="specModalSavings"></span>
+                </div>
+              </div>
+
+              <div>
+                <div class="small fw-bold text-uppercase text-secondary mb-1" style="letter-spacing:0.06em;font-size:0.72rem;">Descripción</div>
+                <div class="spec-desc-box" id="specModalDesc"></div>
+              </div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <span class="meta-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="var(--neon-500)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  <span id="specModalWarrantyPill">Garantía escrita</span>
+                </span>
+                <span class="meta-pill">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="var(--neon-500)" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                  Envíos a todo Paraguay
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabla de Especificaciones Técnicas -->
+          <div>
+            <h4 class="h6 font-display fw-bold text-uppercase text-neon mb-2" style="letter-spacing:0.06em;">Especificaciones técnicas</h4>
+            <div class="spec-table-wrap">
+              <table class="spec-table" aria-label="Tabla de especificaciones técnicas">
+                <tbody id="specModalTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer border-top border-secondary border-opacity-25 px-3 px-md-4 py-3 d-flex flex-wrap justify-content-between gap-2" style="background:#0c110e;">
+          <div class="qty-control" aria-label="Cantidad en ficha técnica">
+            <button type="button" class="qty-btn" id="specQtyMinus" aria-label="Restar unidad">−</button>
+            <span class="qty-val" id="specQtyVal">1</span>
+            <button type="button" class="qty-btn" id="specQtyPlus" aria-label="Sumar unidad">+</button>
+          </div>
+          <div class="d-flex gap-2 flex-grow-1 flex-sm-grow-0">
+            <button type="button" class="btn btn-surface px-3 flex-grow-1 flex-sm-grow-0" style="min-height:44px;" id="specAddCartBtn">Agregar</button>
+            <button type="button" class="btn btn-neon px-4 flex-grow-1 flex-sm-grow-0" style="min-height:44px;" id="specOrderNowBtn">Pedir ahora</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nhk-toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/catalog-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
